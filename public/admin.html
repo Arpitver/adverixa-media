@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Admin Panel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f1f5f9;color:#0f172a}
+.top{position:sticky;top:0;z-index:5;background:#000319;color:#fff;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.top b{font-size:1.05rem}.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:52px;z-index:4}
+.tabs button{white-space:nowrap}.tabs .on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+button{font:inherit;padding:8px 14px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;cursor:pointer}button.p{background:#1d4ed8;color:#fff;border:0;font-weight:700}button.d{color:#dc2626}
+.wrap{max-width:920px;margin:0 auto;padding:16px}.box{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px;margin-bottom:14px}
+h3{margin:18px 0 8px;color:#1d4ed8}.box h3:first-child{margin-top:0}label{display:block;font-size:.82rem;color:#475569;margin-top:10px}
+input,textarea{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;margin-top:3px}textarea{min-height:84px}
+.img img{max-width:160px;max-height:100px;display:block;margin:6px 0;border-radius:8px;background:#0b1430}.bar{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.login{max-width:340px;margin:12vh auto;padding:0 16px}.ok{color:#059669;font-weight:700}.err{color:#dc2626}
+.sv{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e2e8f0;padding:10px 14px;display:flex;gap:12px;align-items:center;justify-content:center;z-index:6}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{border-bottom:1px solid #e2e8f0;padding:8px;text-align:left;vertical-align:top}
+</style></head><body><div id="app"></div><script>
+const SCH={
+s:['Settings',[['Business & Contact'],['brand','Brand name'],['tagline','Tagline'],['phone','Phone shown on site (e.g. 73765 29821)'],['phoneIntl','Phone for tap-to-call (e.g. +917376529821)'],['whatsapp','WhatsApp number, digits only (e.g. 917376529821)'],['email','Email'],['address','Address','a'],['siteUrl','Website URL (https://yourdomain.com)'],['instagram','Instagram URL'],['facebook','Facebook URL'],['linkedin','LinkedIn URL'],['youtube','YouTube URL'],['Images'],['logo','Logo (footer / sharing)','i'],['logoHeader','Header logo','i'],['favicon','Favicon','i'],['Homepage & SEO'],['heroTitle','Hero headline'],['heroText','Hero text','a'],['metaTitle','Homepage SEO title'],['metaDesc','Homepage SEO description','a'],['Tracking & CRM'],['ga4','Google Analytics 4 ID (G-XXXXXXX)'],['pixel','Meta Pixel ID'],['adsId','Google Ads ID (AW-XXXXXXX)'],['adsLabel','Google Ads conversion label'],['webhook','CRM webhook URL (https://…) — new leads are posted here'],['Page text'],['about','About page text','a'],['privacy','Privacy Policy','a'],['terms','Terms & Conditions','a']]],
+services:['Services',[['title','Title'],['slug','URL slug (e.g. seo)'],['icon','Icon (emoji)'],['image','Image','i'],['desc','Short description','a'],['points','Included points (one per line)','a'],['body','Page content','a'],['faq','FAQs (one per line: Question | Answer)','a']],'title'],
+industries:['Industries',[['title','Title'],['text','Description','a']],'title'],
+cases:['Case Studies',[['title','Title'],['industry','Industry'],['challenge','Challenge','a'],['strategy','Strategy','a'],['services','Services delivered'],['results','Verified results','a'],['image','Campaign image','i']],'title'],
+testimonials:['Testimonials',[['name','Client name'],['business','Business'],['industry','Industry'],['text','Testimonial','a'],['photo','Client photo','i'],['rating','Rating (1–5)']],'name'],
+blog:['Blog',[['title','Title'],['slug','URL slug'],['date','Date (YYYY-MM-DD)'],['excerpt','Excerpt','a'],['body','Article text','a'],['image','Image','i']],'title'],
+faqs:['FAQs',[['q','Question'],['a','Answer','a']],'q'],
+benefits:['Benefits',[['title','Title'],['text','Text','a']],'title'],
+why:['Why Choose Us',[['title','Title'],['text','Text','a']],'title'],
+stats:['Stats (homepage numbers)',[['value','Number (e.g. 150)'],['suffix','Suffix (e.g. + or %)'],['label','Label']],'label'],
+process:['Process',[['title','Title'],['text','Text','a']],'title']};
+const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let T=sessionStorage.adm||'',C=null,tab='s',L=[],note='';
+async function api(p,o={}){const r=await fetch('/api/admin/'+p,{...o,headers:{'Content-Type':'application/json',Authorization:'Bearer '+T}});if(r.status===401){T='';sessionStorage.adm='';login();throw 0}const j=await r.json();if(!r.ok)throw new Error(j.error||'Error');return j}
+function login(msg=''){$('#app').innerHTML=`<div class="login box"><h2>Admin Login</h2><label>Password<input id="pw" type="password" autofocus></label><div class="bar"><button class="p" data-a="login">Login</button></div><p class="err">${e(msg)}</p></div>`}
+function fld(path,f,v){const[k,l,t]=f;if(t==='a')return`<label>${e(l)}<textarea data-p="${path}">${e(v)}</textarea></label>`;
+if(t==='i')return`<label class="img">${e(l)}${v?`<img src="${e(v)}" alt="">`:''}<input data-p="${path}" value="${e(v)}" placeholder="Image URL or upload below"><input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-up="${path}"></label>`;
+return`<label>${e(l)}<input data-p="${path}" value="${e(v)}"></label>`}
+function view(){if(!C)return;const tabs=Object.keys(SCH).map(k=>`<button data-a="tab" data-k="${k}" class="${tab===k?'on':''}">${SCH[k][0]}</button>`).join('')+`<button data-a="tab" data-k="leads" class="${tab==='leads'?'on':''}">Leads (${L.length})</button>`;
+let b='';
+if(tab==='s'){b='<div class="box">'+SCH.s[1].map(f=>f.length===1?`<h3>${e(f[0])}</h3>`:fld('s.'+f[0],f,C.s[f[0]])).join('')+'</div>'}
+else if(tab==='leads'){b=`<div class="box"><div class="bar"><button data-a="csv">Download CSV</button><button data-a="refresh">Refresh</button></div><div class="tw"><table><tr><th>Date</th><th>Name</th><th>Phone</th><th>Email</th><th>Company</th><th>Service</th><th>Message</th></tr>${L.map(x=>`<tr><td>${e((x.date||'').slice(0,10))}</td><td>${e(x.name)}</td><td><a href="https://wa.me/${e(x.phone.replace(/\D/g,''))}" target="_blank">${e(x.phone)}</a></td><td>${e(x.email)}</td><td>${e(x.company)}<br>${e(x.website)}</td><td>${e(x.service)}<br>${e(x.budget)}</td><td>${e(x.message)}</td></tr>`).join('')||'<tr><td colspan=7>No leads yet.</td></tr>'}</table></div></div>`}
+else{const[n,fs,tk]=SCH[tab];b=C[tab].map((it,i)=>`<div class="box"><h3>${i+1}. ${e(it[tk]||'(untitled)')}</h3>${fs.map(f=>fld(tab+'.'+i+'.'+f[0],f,it[f[0]])).join('')}<div class="bar"><button data-a="up" data-i="${i}">↑</button><button data-a="down" data-i="${i}">↓</button><button class="d" data-a="del" data-i="${i}">Delete</button></div></div>`).join('')+`<div class="bar"><button class="p" data-a="add">+ Add new</button></div>`}
+const y=scrollY;$('#app').innerHTML=`<div class="top"><b>Admin Panel</b><span><a href="/" target="_blank" style="color:#9fd0ff">View site</a> · <button data-a="logout">Logout</button></span></div><div class="tabs">${tabs}</div><div class="wrap">${b}</div><div class="sv"><button class="p" data-a="save">Save all changes</button><span id="note" class="ok">${e(note)}</span></div><div style="height:70px"></div>`;scrollTo(0,y)}
+function set(p,v){const a=p.split('.');let o=C;for(let i=0;i<a.length-1;i++)o=o[a[i]];o[a[a.length-1]]=v}
+const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+async function load(){C=await api('content');C.stats=C.stats||[{value:8,suffix:'',label:'Core marketing services'},{value:8,suffix:'',label:'Industries we serve'},{value:4,suffix:'',label:'Step growth process'},{value:1,suffix:' day',label:'Typical first-reply target'}];try{L=await api('leads')}catch{}view()}
+document.addEventListener('input',x=>{if(x.target.dataset.p)set(x.target.dataset.p,x.target.value)});
+document.addEventListener('change',async x=>{const p=x.target.dataset.up;if(!p||!x.target.files[0])return;const f=x.target.files[0];if(f.size>5e6){alert('Max 5 MB');return}
+const d=await new Promise(r=>{const R=new FileReader();R.onload=()=>r(R.result);R.readAsDataURL(f)});try{const j=await api('upload',{method:'POST',body:JSON.stringify({name:f.name,data:d})});set(p,j.url);note='Image uploaded — click Save all changes';view()}catch(er){alert(er.message)}});
+document.addEventListener('click',async x=>{const b=x.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=+b.dataset.i;
+if(a==='login'){try{const r=await fetch('/api/admin/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('#pw').value})}),j=await r.json();if(!r.ok)return login(j.error);T=j.token;sessionStorage.adm=T;load()}catch{login('Network error')}}
+else if(a==='tab'){tab=b.dataset.k;note='';if(tab==='leads')try{L=await api('leads')}catch{}view()}
+else if(a==='add'){const fs=SCH[tab][1],o={};fs.forEach(f=>o[f[0]]='');C[tab].push(o);view();scrollTo(0,document.body.scrollHeight)}
+else if(a==='del'){if(confirm('Delete this item?')){C[tab].splice(i,1);view()}}
+else if(a==='up'&&i>0){[C[tab][i-1],C[tab][i]]=[C[tab][i],C[tab][i-1]];view()}
+else if(a==='down'&&i<C[tab].length-1){[C[tab][i+1],C[tab][i]]=[C[tab][i],C[tab][i+1]];view()}
+else if(a==='save'){['services','blog'].forEach(k=>C[k].forEach(it=>{it.slug=slug(it.slug||it.title)||'item-'+Date.now()}));try{await api('content',{method:'PUT',body:JSON.stringify(C)});note='Saved ✓ — live on the website';}catch(er){note='';alert(er.message)}view()}
+else if(a==='logout'){sessionStorage.adm='';T='';login()}
+else if(a==='refresh'){L=await api('leads');view()}
+else if(a==='csv'){const h=['date','name','email','phone','company','website','industry','service','budget','message'],q=v=>'"'+String(v||'').replace(/"/g,'""')+'"';const s=h.join(',')+'\n'+L.map(l=>h.map(k=>q(l[k])).join(',')).join('\n');const u=URL.createObjectURL(new Blob([s],{type:'text/csv'})),A=document.createElement('a');A.href=u;A.download='leads.csv';A.click()}});
+document.addEventListener('keydown',x=>{if(x.key==='Enter'&&$('#pw'))document.querySelector('[data-a=login]').click()});
+T?load().catch(()=>{}):login();
+</script></body></html>

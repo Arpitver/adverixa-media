@@ -1,0 +1,5 @@
+.env
+data/leads.json
+data/*.bak
+public/uploads/*
+!public/uploads/.gitkeep

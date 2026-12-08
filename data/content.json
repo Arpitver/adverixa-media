@@ -1,0 +1,353 @@
+{
+  "s": {
+    "brand": "ADVERIXA MEDIA",
+    "tagline": "ADVERIXA MEDIA — We Turn Attention Into Revenue.",
+    "siteUrl": "https://www.yourdomain.com",
+    "metaTitle": "ADVERIXA MEDIA | Digital Marketing Agency in India – SEO, Ads & Lead Generation",
+    "metaDesc": "ADVERIXA MEDIA helps Indian businesses attract quality leads and scale through SEO, performance marketing, social media and conversion-focused websites.",
+    "phone": "7376529821",
+    "phoneIntl": "+917376529821",
+    "whatsapp": "917376529821",
+    "email": "contactadverixamedia@gmail.com",
+    "address": "Delhi NCR",
+    "instagram": "",
+    "facebook": "",
+    "linkedin": "",
+    "youtube": "",
+    "logo": "/img/logo.png",
+    "logoHeader": "/img/logo-header.png",
+    "favicon": "/img/favicon.png",
+    "heroTitle": "Turn Your Digital Presence Into a Powerful Growth Engine.",
+    "heroText": "We help ambitious businesses attract quality leads, increase sales, and scale faster through strategic digital marketing, performance advertising, SEO and conversion-focused websites.",
+    "ga4": "",
+    "pixel": "",
+    "adsId": "",
+    "adsLabel": "",
+    "webhook": "",
+    "about": "ADVERIXA MEDIA is a digital marketing and growth agency helping businesses across India build powerful brands, reach the right audience and generate quality leads.\n\nWe bring together creative thinking, strategic marketing and data-driven insights to create digital experiences that drive meaningful results.\n\nFrom building brand identity to managing high-performance advertising campaigns, we focus on turning business goals into measurable growth.\n\nWe believe marketing is not just about visibility — it's about creating connections, building trust and driving real business impact\n \n Strategize . Connect . Grow .",
+    "privacy": "This Privacy Policy explains how ADVERIXA MEDIA collects and uses information you submit through this website, such as your name, email, phone number and business details.\n\nWe use this information only to respond to your enquiry and improve our services. We do not sell your personal data. We may use analytics and advertising cookies (Google Analytics, Meta Pixel, Google Ads) to measure performance.\n\n",
+    "terms": "By using this website you agree to these terms. Content is provided for general information and does not guarantee any specific marketing result.\n\nService scope, pricing and deliverables are defined in a written proposal or agreement. Estimates from our tools are illustrative only.\n"
+  },
+  "services": [
+    {
+      "slug": "seo",
+      "title": "Search Engine Optimization (SEO)",
+      "icon": "",
+      "image": "/uploads/1796722641196-download4.png",
+      "desc": "Rank higher on Google and earn steady, high-intent organic traffic.",
+      "points": "Technical SEO\nOn-page SEO\nOff-page SEO\nLocal SEO\nKeyword research\nOrganic traffic growth",
+      "body": "Customers search before they buy. Our SEO work fixes technical issues, builds content around the keywords your buyers use, and earns the authority search engines look for.\n\nWe start with an audit, set clear priorities and report progress in plain language.",
+      "faq": "How long does SEO take? | SEO is gradual. Many sites see early movement within a few months, depending on competition and site health.\nDo you do local SEO? | Yes — Google Business Profile, local citations and location pages."
+    },
+    {
+      "slug": "performance-marketing",
+      "title": "Performance Marketing",
+      "icon": "",
+      "image": "/uploads/1796722657922-download5.png",
+      "desc": "Google Ads and Meta Ads campaigns built around leads and sales, not vanity clicks.",
+      "points": "Google Ads\nMeta Ads\nPPC campaigns\nConversion tracking\nCampaign optimization",
+      "body": "We plan campaigns around your goals, set up proper conversion tracking and optimise continuously so budget goes where it performs.\n\nYou get transparent reporting showing spend, leads and cost per lead.",
+      "faq": "How much should I spend on Google Ads? | It depends on your industry and goals. We recommend a budget after reviewing your market.\nDo you set up tracking? | Yes — GA4, Meta Pixel and Google Ads conversion tracking."
+    },
+    {
+      "slug": "social-media-marketing",
+      "title": "Social Media Marketing",
+      "icon": "",
+      "image": "/uploads/1796722684091-download6.png",
+      "desc": "Build a consistent brand presence and an engaged community.",
+      "points": "Instagram marketing\nFacebook marketing\nContent strategy\nSocial media management\nCommunity growth",
+      "body": "We plan content, design creatives, schedule posts and engage with your audience so social media supports real business goals.",
+      "faq": "Which platforms do you manage? | Mainly Instagram, Facebook and LinkedIn; we recommend based on your audience."
+    },
+    {
+      "slug": "lead-generation",
+      "title": "Lead Generation",
+      "icon": "",
+      "image": "/uploads/1796722703912-download7.png",
+      "desc": "Predictable, qualified enquiries through funnels that convert.",
+      "points": "B2B lead generation\nLanding page funnels\nLead capture systems\nLead nurturing\nConversion optimization",
+      "body": "We combine targeted traffic, focused landing pages and follow-up systems so more visitors become qualified conversations.",
+      "faq": "Can you help generate B2B leads? | Yes — through targeted ads, SEO, landing pages and nurturing sequences."
+    },
+    {
+      "slug": "website-development",
+      "title": "Website Design & Development",
+      "icon": "",
+      "image": "/uploads/1796722719952-download.png",
+      "desc": "Fast, mobile-friendly websites designed to turn visitors into enquiries.",
+      "points": "Business websites\nLanding pages\neCommerce websites\nWordPress websites\nConversion-focused UI/UX",
+      "body": "We design and build clean, fast websites with clear calls to action, SEO-ready structure and tracking in place from day one.",
+      "faq": "Do you build eCommerce sites? | Yes, including WordPress/WooCommerce and custom builds."
+    },
+    {
+      "slug": "branding-creative-design",
+      "title": "Branding & Creative Design",
+      "icon": "",
+      "image": "/uploads/1796722753020-download1.png",
+      "desc": "A memorable brand identity and creatives that stand out.",
+      "points": "Brand identity\nLogo design\nCreative campaigns\nSocial media creatives",
+      "body": "From logo to full brand guidelines and campaign creatives, we help your business look as professional as it is.",
+      "faq": "Can you redesign my existing logo? | Yes — we can refresh or fully redesign it."
+    },
+    {
+      "slug": "content-marketing",
+      "title": "Content Marketing",
+      "icon": "",
+      "image": "/uploads/1796722771123-download2.png",
+      "desc": "Helpful content that ranks, builds trust and supports sales.",
+      "points": "SEO blogs\nCopywriting\nWebsite content\nMarketing strategy",
+      "body": "We create original, search-friendly content that answers customer questions and moves them toward enquiry.",
+      "faq": "Can you write in Hindi? | Please ask during the consultation and we will confirm language needs."
+    },
+    {
+      "slug": "email-whatsapp-marketing",
+      "title": "Email & WhatsApp Marketing",
+      "icon": "",
+      "image": "/uploads/1796722603801-download3.png",
+      "desc": "Automated follow-ups that retain customers and revive leads.",
+      "points": "Email automation\nCustomer retention\nWhatsApp campaigns\nLead follow-ups",
+      "body": "We set up compliant email and WhatsApp journeys so no lead goes cold and repeat customers keep coming back.",
+      "faq": "Is WhatsApp marketing compliant? | We follow platform rules and use opted-in contacts only."
+    }
+  ],
+  "industries": [
+    {
+      "title": "Real Estate",
+      "text": "Project-launch campaigns, site-visit lead funnels and local search visibility."
+    },
+    {
+      "title": "Healthcare & Clinics",
+      "text": "Local visibility and appointment-driven enquiries from nearby patients."
+    },
+    {
+      "title": "Education & Coaching",
+      "text": "Admission lead generation, demo-class funnels and automated follow-ups."
+    },
+    {
+      "title": "eCommerce & Retail",
+      "text": "Shopping ads, retention flows and conversion optimization."
+    },
+    {
+      "title": "Hospitality & Restaurants",
+      "text": "Local SEO, social content and booking campaigns."
+    },
+    {
+      "title": "Technology & SaaS",
+      "text": "Demo-request funnels, content marketing and B2B lead nurturing."
+    },
+    {
+      "title": "Finance & Professional Services",
+      "text": "Trust-led content and qualified consultation leads."
+    },
+    {
+      "title": "Local Businesses",
+      "text": "Google Business Profile, local SEO and call-driven campaigns."
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Quality Lead Generation",
+      "text": "Reach buyers with real intent, not just clicks."
+    },
+    {
+      "title": "Data-Driven Marketing",
+      "text": "Every decision backed by tracking and insight."
+    },
+    {
+      "title": "Performance-Focused Campaigns",
+      "text": "Built around enquiries, sales and ROI."
+    },
+    {
+      "title": "Transparent Reporting",
+      "text": "Clear reports you can actually understand."
+    }
+  ],
+  "why": [
+    {
+      "title": "Customized Growth Strategies",
+      "text": "No templates — plans built around your goals."
+    },
+    {
+      "title": "ROI-Focused Planning",
+      "text": "Budgets tied to measurable business outcomes."
+    },
+    {
+      "title": "Dedicated Support",
+      "text": "A team that knows your business."
+    },
+    {
+      "title": "Transparent Performance Reports",
+      "text": "Plain-language updates, no jargon."
+    },
+    {
+      "title": "Creative Meets Analytics",
+      "text": "Great design, validated by data."
+    },
+    {
+      "title": "Continuous Optimization",
+      "text": "Always testing, always improving."
+    }
+  ],
+  "process": [
+    {
+      "title": "Discover",
+      "text": "Understand the business, audience and goals."
+    },
+    {
+      "title": "Strategize",
+      "text": "Build a customized digital growth roadmap."
+    },
+    {
+      "title": "Execute",
+      "text": "Launch campaigns and high-performing digital experiences."
+    },
+    {
+      "title": "Optimize & Scale",
+      "text": "Measure, improve conversions and scale what works."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Transforming an Online Fashion Store into a Growing Brand",
+      "industry": "Fashion & E-commerce",
+      "challenge": "The client had low website traffic, poor conversion rates, and struggled to generate consistent online sales despite having quality products.",
+      "strategy": "Developed a targeted digital marketing strategy combining Meta Ads, Google Ads, SEO optimization, and social media marketing. Improved audience targeting and optimized landing pages.\n",
+      "services": "Meta Ads, Google Ads, SEO, Social Media Management, Conversion Rate Optimization.",
+      "results": "Sample portfolio metrics \n\n. 3.5x Return on Ad Spend (ROAS)\n\n. 180% increase in website traffic\n\n. 65% increase in online sales\n\n. 40% reduction in customer acquisition cost",
+      "image": "/uploads/1793427691564-WhatsAppImage2026-10-31at11451.jpg"
+    },
+    {
+      "title": "Generating Quality Property Leads Through Targeted Advertising",
+      "industry": " Real Estate",
+      "challenge": "The real estate business struggled to attract qualified property buyers and sellers. Traditional marketing generated expensive leads with low conversion rates.",
+      "strategy": "Created location-based advertising campaigns, engaging property creatives, lead generation funnels, and retargeting campaigns to reach potential buyers.",
+      "services": "Facebook Lead Ads, Instagram Marketing, Google Ads, Landing Page Design, Lead Generation, Retargeting",
+      "results": "- Sample portfolio metrics (illustrative):\n  - 250% increase in qualified leads\n  - 55% reduction in cost per lead\n  - 3x increase in campaign enquiries\n  - 120% growth in social media engagement",
+      "image": "/uploads/1793428000863-WhatsAppImage2026-10-31at11451.jpg"
+    },
+    {
+      "title": "Building Brand Authority and Increasing SaaS Signups",
+      "industry": "Technology / SaaS",
+      "challenge": " A growing software company struggled with low brand awareness, limited organic traffic, and difficulty attracting potential customers in a competitive market.",
+      "strategy": " Implemented an integrated SEO and content marketing strategy, improved website performance, created educational social media content, and launched targeted Google Ads campaigns",
+      "services": " SEO, Content Marketing, Google Ads, LinkedIn Marketing, Website Optimization, Brand Strategy",
+      "results": "- Sample portfolio metrics :\n  - 200% increase in organic traffic\n  - 75% growth in website enquiries\n  - 90% increase in social media reach\n  - 2.5x growth in monthly trial signups",
+      "image": "/uploads/1793428173388-WhatsAppImage2026-10-31at11383.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Amit Kumar",
+      "business": "AK Enterprises",
+      "industry": "Real Estate",
+      "text": "Adverixa Media helped our business generate high-quality leads through well-planned Meta Ads campaigns on Facebook and Instagram. We received relevant enquiries from potential customers who were genuinely interested in our services. Their targeting strategies, campaign management and continuous support made a positive difference to our lead generation efforts. Highly recommended for businesses looking to grow online.",
+      "photo": "/uploads/1793425518264-WhatsAppImage2026-10-31at11102.jpg",
+      "rating": 4,
+      "verified": "yes"
+    },
+    {
+      "name": "Amit Singh",
+      "business": "AS Enterprises",
+      "industry": "E-commerce",
+      "text": "The team provided a structured approach to SEO and digital marketing. Their recommendations helped us improve our website content, search visibility and overall digital strategy. We appreciate their dedication and communication.",
+      "photo": "/uploads/1793425752024-WhatsAppImage2026-10-31at11182.jpg",
+      "rating": 4.5,
+      "verified": "yes"
+    },
+    {
+      "name": "Shandhya Verma",
+      "business": "SR Solutions",
+      "industry": "- Professional Services",
+      "text": "We had a great experience working on our website with the team. They understood our requirements and delivered a clean, modern and user-friendly website. Their support and attention to detail made the entire process smooth.",
+      "photo": "/uploads/1793426131093-WhatsAppImage2026-10-31at11251.jpg",
+      "rating": 3.5,
+      "verified": "yes"
+    }
+  ],
+  "blog": [
+    {
+      "title": "5 Signs Your Website Is Losing Leads",
+      "slug": "signs-website-losing-leads",
+      "date": "2026-10-01",
+      "excerpt": "Common conversion problems that quietly cost businesses enquiries.",
+      "body": "Many websites get traffic but few enquiries. Common causes include slow loading, unclear calls to action, long forms and weak trust signals.\n\nStart by checking mobile speed, making your main action obvious on every page, and keeping forms short.",
+      "image": ""
+    },
+    {
+      "title": "Google Ads or SEO: Where Should You Start?",
+      "slug": "google-ads-or-seo",
+      "date": "2026-10-10",
+      "excerpt": "A simple way to decide between paid and organic growth.",
+      "body": "Google Ads can bring enquiries quickly, while SEO builds compounding traffic over time. Many businesses start with ads to learn what converts, then invest in SEO for long-term growth.\n\nThe right mix depends on budget, competition and timeline.",
+      "image": ""
+    },
+    {
+      "title": "How to Track Marketing Results Properly",
+      "slug": "track-marketing-results",
+      "date": "2026-10-20",
+      "excerpt": "The basics of conversion tracking every business needs.",
+      "body": "Without tracking, marketing is guesswork. Set up Google Analytics 4, a Meta Pixel and conversion events for form submissions and calls.\n\nReview cost per lead and lead quality monthly, not just clicks.",
+      "image": ""
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What digital marketing services does ADVERIXA MEDIA offer?",
+      "a": "SEO, performance marketing (Google & Meta Ads), social media, lead generation, website development, branding, content marketing, and email & WhatsApp marketing."
+    },
+    {
+      "q": "How can digital marketing generate leads for my business?",
+      "a": "By reaching people already searching or interested, then guiding them through optimized landing pages and follow-ups."
+    },
+    {
+      "q": "How long does SEO take to show results?",
+      "a": "SEO is gradual. Many businesses see early movement in a few months; timelines depend on competition and site health."
+    },
+    {
+      "q": "How much should I invest in Google Ads?",
+      "a": "It depends on your industry, goals and competition. We recommend a budget after reviewing your market."
+    },
+    {
+      "q": "Do you provide customized marketing packages?",
+      "a": "Yes. Every plan is tailored to your goals and budget."
+    },
+    {
+      "q": "Can you help generate B2B leads?",
+      "a": "Yes — through targeted ads, SEO, landing pages and nurturing."
+    },
+    {
+      "q": "Do you work with businesses across India?",
+      "a": "Yes, we work with businesses across India."
+    },
+    {
+      "q": "How do you measure marketing campaign performance?",
+      "a": "We track leads, cost per lead, conversions and revenue-linked metrics, and share transparent reports."
+    },
+    {
+      "q": "How can I get a free marketing consultation?",
+      "a": "Use the audit form, call us, or message us on WhatsApp."
+    }
+  ],
+  "stats": [
+    {
+      "value": 8,
+      "suffix": "",
+      "label": "Core marketing services"
+    },
+    {
+      "value": "20+",
+      "suffix": "",
+      "label": "Industries we serve"
+    },
+    {
+      "value": 4,
+      "suffix": "",
+      "label": "Step growth process"
+    },
+    {
+      "value": 1,
+      "suffix": " day",
+      "label": "Typical first-reply target"
+    }
+  ]
+}
